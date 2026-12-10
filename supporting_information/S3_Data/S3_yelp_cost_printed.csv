@@ -1,0 +1,6 @@
+method,train_s_per_epoch,peak_gpu_gb,inference_ms_per_user,source,evaluated_users,note
+CF,4.1,CPU,2.18,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.h printed output,14129,train time is ONE epoch; baseline latency over first 200 users
+VBPR,36.9,CPU,37.33,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.h printed output,14129,train time is ONE epoch; baseline latency over first 200 users
+SA-RS,0.0,CPU,12.30,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.h printed output,14129,train time is ONE epoch; baseline latency over first 200 users
+TrustMF,8.8,CPU,2.28,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.h printed output,14129,train time is ONE epoch; baseline latency over first 200 users
+HMRS (Proposed),54.2,11.03,1.71,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.h printed output,14129,train time is ONE epoch; baseline latency over first 200 users

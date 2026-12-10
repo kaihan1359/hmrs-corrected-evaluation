@@ -1,0 +1,2 @@
+comparison,seed,ndcg_full,ndcg_concat,delta,test,t,p,source
+Full HMRS vs HMRS-Concat,42,0.1285,0.1272,+0.0013,paired t-test on per-user NDCG@10 (scipy.stats.ttest_rel),2.452,0.01422,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.g printed output

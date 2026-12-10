@@ -1,0 +1,6 @@
+variant,seed,n_seeds,HitRate@10,NDCG@10,Coverage,Diversity,source
+Full HMRS,42,1,0.3308,0.1285,0.0526,0.2046,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.g printed output
+- sentiment,42,1,0.3304,0.1288,0.0489,0.2073,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.g printed output
+- visual,42,1,0.3310,0.1282,0.0451,0.2155,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.g printed output
+- trust,42,1,0.3280,0.1275,0.0464,0.1935,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.g printed output
+HMRS-Concat,42,1,0.3278,0.1272,0.0447,0.1969,notebooks/executed/hmrs-yelp-2028.ipynb cell 13.g printed output
