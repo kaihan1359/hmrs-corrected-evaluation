@@ -4,6 +4,8 @@ Code, executed notebooks, result files and Supporting Information for the PLOS O
 *"Designing a Multi-source Recommender System Based on Sentiment Analysis, Social Trust, and Visual Features"*
 (PONE-D-26-24862, revision 2; short title *Multi-source recommendation: a corrected evaluation*).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25053891.svg)](https://doi.org/10.5281/zenodo.25053891) — archived release v2.0.0: https://doi.org/10.5281/zenodo.25053891
+
 * **Every number in the manuscript's result tables comes from a file in this repository.**
   `scripts/verify_manuscript.py` checks all 518 of them against the files (0 differences on 2026-12-10).
 * **No raw data are included** (licence terms, see [`docs/DATA.md`](docs/DATA.md)); `scripts/download_data.py` fetches both datasets.
