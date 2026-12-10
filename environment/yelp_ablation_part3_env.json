@@ -1,0 +1,23 @@
+{
+  "notebook": "yelp_ablation_part3",
+  "dataset": "yelp",
+  "utc_start": "2026-12-09T06:34:11Z",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "kaggle_docker_image": "gcr.io/kaggle-gpu-images/python@sha256:fc720c15545eb096a510e1f085b17fc118387a007599424d953a4f327b71cacf",
+  "kaggle_kernel_run_type": "Batch",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "cudnn": 92700,
+  "gpu": "Tesla T4",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "skimage": "0.25.2",
+  "PIL": "13.0.0",
+  "matplotlib": "3.10.0",
+  "torch_geometric": "unavailable (ModuleNotFoundError)",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "deterministic_algorithms": "requested (warn_only=True)"
+}

@@ -1,0 +1,10 @@
+# raw data must never be committed (Yelp Dataset User Agreement s.4(A),(D);
+# Google Maps contents (c) original authors)
+data/
+*.json.gz
+yelp_dataset/
+yelp_photos/
+reviews.csv
+si_out/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,5 @@
+comparison,n_pairs,median_delta_ndcg,wilcoxon_p,holm_adjusted_p,significant_holm_0.05
+Full HMRS vs without visual,735,0.0,0.099272,0.397086,False
+Full HMRS vs without sentiment,735,0.0,0.210563,0.63169,False
+Full HMRS vs without trust,735,0.0,0.838399,1.0,False
+Full HMRS vs uniform averaging,735,0.0,0.875072,1.0,False

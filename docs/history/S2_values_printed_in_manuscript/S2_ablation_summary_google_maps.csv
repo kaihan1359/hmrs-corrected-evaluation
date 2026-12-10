@@ -1,0 +1,6 @@
+variant,HitRate@10_mean,HitRate@10_ci95,NDCG@10_mean,NDCG@10_ci95,Coverage_mean,Coverage_ci95,Diversity_mean,Diversity_ci95
+Full HMRS,0.0939,0.0276,0.0405,0.0126,0.1180,0.0136,0.5025,0.0116
+Without sentiment,0.0993,0.0302,0.0426,0.0155,0.1260,0.0142,0.5036,0.0131
+Without visual,0.1020,0.0293,0.0473,0.0117,0.1440,0.0286,0.5016,0.0157
+Without trust,0.0980,0.0296,0.0412,0.0118,0.1180,0.0184,0.4983,0.0126
+Gate replaced by uniform averaging,0.0912,0.0308,0.0403,0.0128,0.1380,0.0578,0.4946,0.0161

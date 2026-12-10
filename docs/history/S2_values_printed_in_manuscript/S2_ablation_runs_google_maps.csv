@@ -1,0 +1,26 @@
+variant,seed,HitRate@10,NDCG@10,Coverage,Diversity
+Full HMRS,42,0.0816,0.0325,0.11,0.513
+Full HMRS,43,0.0748,0.0334,0.13,0.4891
+Full HMRS,44,0.0816,0.0348,0.11,0.5038
+Full HMRS,45,0.1293,0.0557,0.13,0.5085
+Full HMRS,46,0.102,0.0462,0.11,0.4981
+Without sentiment,42,0.0748,0.0307,0.12,0.5137
+Without sentiment,43,0.0748,0.0338,0.14,0.4869
+Without sentiment,44,0.102,0.0379,0.13,0.5079
+Without sentiment,45,0.1293,0.0608,0.13,0.5093
+Without sentiment,46,0.1156,0.0496,0.11,0.5002
+Without visual,42,0.0952,0.0474,0.16,0.5121
+Without visual,43,0.0816,0.0355,0.17,0.4875
+Without visual,44,0.0952,0.0462,0.14,0.5175
+Without visual,45,0.1429,0.0618,0.14,0.4945
+Without visual,46,0.0952,0.0455,0.11,0.4967
+Without trust,42,0.0816,0.0361,0.14,0.4886
+Without trust,43,0.068,0.032,0.12,0.4894
+Without trust,44,0.102,0.0366,0.12,0.5074
+Without trust,45,0.1293,0.0556,0.1,0.5104
+Without trust,46,0.1088,0.0456,0.11,0.496
+Gate replaced by uniform averaging,42,0.068,0.0315,0.22,0.4822
+Gate replaced by uniform averaging,43,0.0748,0.0334,0.12,0.48
+Gate replaced by uniform averaging,44,0.0816,0.0348,0.11,0.5038
+Gate replaced by uniform averaging,45,0.1293,0.0555,0.13,0.509
+Gate replaced by uniform averaging,46,0.102,0.0463,0.11,0.498
